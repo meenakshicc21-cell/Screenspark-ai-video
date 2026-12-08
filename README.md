@@ -35,3 +35,4 @@ This version adds a real video-generation API route. It animates an uploaded sti
 ## Next milestone
 Connect a text-to-image model so the app can turn each storyboard scene prompt into an image automatically, then animate each image and assemble the clips into a longer MP4.
 SceneSpark AI Video Studio
+Trigger SceneSpark deployment
